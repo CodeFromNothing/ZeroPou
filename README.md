@@ -26,6 +26,8 @@ Ce projet a été réalisé avec le soutien de [PawnHoster](https://pawnhoster.c
 - un technicien mis à disposition pour l'aide au développement
 - des VPS gratuits pour le déploiement et les tests
 
-<a href="https://pawnhoster.com">
-  <img src="assets/VPS3.png" alt="PawnHoster" width="150">
-</a>
+<p align="center">
+  <a href="https://pawnhoster.com">
+    <img src="assets/VPS3.png" alt="PawnHoster" width="300">
+  </a>
+</p>
