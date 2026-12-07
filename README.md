@@ -28,8 +28,8 @@ Ce projet a été réalisé avec le soutien de [PawnHoster](https://pawnhoster.c
 
 <p align="center">
   <a href="https://pawnhoster.com">
-    <img src="assets/VPS3.png" alt="PawnHoster" width="200">
+    <img src="assets/VPS3.png" alt="PawnHoster" height="120">
   </a>
-  &nbsp;&nbsp;&nbsp;✕&nbsp;&nbsp;&nbsp;
-  <img src="assets/ZeroPouLogo.png" alt="ZeroPou" width="200">
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="assets/ZeroPouLogo.png" alt="ZeroPou" height="120">
 </p>
