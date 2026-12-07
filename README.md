@@ -1,4 +1,4 @@
-# [NomAppli]
+# ZeroPou
 
 Appli de rappels pour suivre un traitement anti-poux (emails et notifications aux bons moments).
 
