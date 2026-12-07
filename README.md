@@ -27,9 +27,7 @@ Ce projet a été réalisé avec le soutien de [PawnHoster](https://pawnhoster.c
 - des VPS gratuits pour le déploiement et les tests
 
 <p align="center">
-  <a href="https://pawnhoster.com">
-    <img src="assets/VPS3.png" alt="PawnHoster" height="120">
-  </a>
+  <a href="https://pawnhoster.com"><img src="assets/VPS3.png" alt="PawnHoster" height="200"></a>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="assets/ZeroPouLogo.png" alt="ZeroPou" height="120">
+  <img src="assets/ZeroPouLogo.png" alt="ZeroPou" height="200">
 </p>
