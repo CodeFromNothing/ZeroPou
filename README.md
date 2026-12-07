@@ -18,3 +18,12 @@ docker compose up -d --build
 - Frontend : http://localhost:3000
 - API : http://localhost:8080
 - n8n : http://localhost:5678
+
+## Partenaire
+
+Ce projet a été réalisé avec le soutien de [PawnHoster](https://pawnhoster.com) :
+
+- un technicien mis à disposition pour l'aide au développement
+- des VPS gratuits pour le déploiement et les tests
+
+[![PawnHoster](assets/p-logo.jpg)](https://pawnhoster.com)
