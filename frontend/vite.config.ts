@@ -10,9 +10,9 @@ const headers = {
   'Referrer-Policy': 'strict-origin-when-cross-origin',
 }
 
-// https://vite.dev/config/
+const proxy = { '/api': 'http://127.0.0.1:8080' }
 export default defineConfig({
   plugins: [react(), tailwindcss()],
-  server: { headers },   // npm run dev
-  preview: { headers },  // npm run preview
+  server: { headers, proxy, port: 3000 },
+  preview: { headers, proxy },
 })

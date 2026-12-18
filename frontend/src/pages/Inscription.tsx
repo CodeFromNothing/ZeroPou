@@ -15,14 +15,14 @@ export default function Inscription() {
     const data = Object.fromEntries(new FormData(e.currentTarget));
 
     try {
-      const res = await fetch("http://localhost:3000/api/register", {
+      const res = await fetch("/api/register", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(data),
       });
 
       if (!res.ok) {
-        setErreur("Inscription impossible, réessaie.");
+        setErreur(res.status === 409 ? "Un compte existe déjà avec cet e-mail." : "Inscription impossible. Vérifiez les champs et réessayez.");
         return;
       }
 
@@ -38,6 +38,7 @@ export default function Inscription() {
       <form onSubmit={handleSubmit} className="flex flex-col gap-4">
         <input type="text" name="nom" placeholder="Nom" autoComplete="family-name" required className={input} />
         <input type="text" name="prenom" placeholder="Prénom" autoComplete="given-name" required className={input} />
+        <input type="email" name="email" placeholder="E-mail" autoComplete="email" required maxLength={254} className={input} />
         <input type="tel" name="telephone" placeholder="Numéro" autoComplete="tel" className={input} />
         <input type="text" name="street" placeholder="Rue" autoComplete="street-address" className={input} />
         <div className="grid grid-cols-2 gap-4">

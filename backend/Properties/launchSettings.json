@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "ZeroPou": {
+      "commandName": "Project",
+      "environmentVariables": { "ASPNETCORE_ENVIRONMENT": "Development" }
+    }
+  }
+}
