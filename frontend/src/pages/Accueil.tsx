@@ -5,8 +5,6 @@ const icons = {
   calendar: <><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-13 5 3 3 5-5"/></>,
   bell: <path d="M18 9a6 6 0 0 0-12 0c0 6-3 6-3 9h18c0-3-3-3-3-9M10 21q2 2 4 0M12 2v1"/>,
   heart: <path d="M12 21 4 13C-3 6 6-2 12 5c6-7 15 1 8 8Z"/>,
-  arrow: <path d="M4 12h16m-6-6 6 6-6 6"/>,
-  down: <path d="M12 4v16m-6-6 6 6 6-6"/>,
   check: <path d="m5 12 5 5L20 7"/>,
 };
 
@@ -46,7 +44,7 @@ export default function Accueil() {
             </em></h1>
             <p className="lead">ZeroPou vous accompagne du premier soin au dernier contrôle, avec un calendrier personnalisé et des rappels pour ne rien oublier.</p>
             <div className="actions">
-              <Link className="primary" to="/inscription">Créer mon compte <Icon name="arrow"/></Link>
+              <Link className="primary" to="/inscription">Créer mon compte</Link>
               <a href="#fonctionnement">Comment ça marche ? </a>
             </div>
           </div>

@@ -1,0 +1,24 @@
+.care { min-height:80vh; background:linear-gradient(#edf9f6,white); color:#143b40; padding:clamp(2rem,5vw,4rem) 5% }
+.care p { color:#486368; line-height:1.6 }
+.plan-panel { margin-top:2rem; background:white; border:1px solid #dcece8; box-shadow:0 12px 45px #154d500c; border-radius:28px; padding:clamp(20px,5vw,44px) }
+.plan-caption { font-size:.8rem; font-weight:700; color:#216f6b; letter-spacing:.09em; text-transform:uppercase }
+.plan-panel h2 { font-size:clamp(1.35rem,3vw,1.8rem); line-height:1.25; font-weight:700; letter-spacing:-.03em; margin:1.4rem 0 }
+.care progress { appearance:none; border:none; height:8px; border-radius:10px; overflow:hidden; background:#e2f1ee; color:#238278 }
+.care form progress { width:32% }
+.care progress::-webkit-progress-bar { background:#e2f1ee }
+.care progress::-webkit-progress-value { background:#238278 }
+.care progress::-moz-progress-bar { background:#238278 }
+.care button { font-weight:600; cursor:pointer }
+.care button:disabled { opacity:.55; cursor:wait }
+.care .plan-action { background:#176f6b; color:white; padding:13px 22px; border-radius:40px }
+.care .plan-action:hover { background:#115651 }
+.care fieldset label { display:grid; gap:9px; font-weight:600; min-width:0 }
+.care select,.care input[type=date],.care .plan-option { background:white; border:1px solid #c8deda; border-radius:15px; padding:15px; font-weight:400; width:100%; min-width:0 }
+.care fieldset .plan-option { display:flex; align-items:center; gap:14px; cursor:pointer }
+.care .plan-option:is(:hover,:has(:checked)),.care .current { background:#effaf7; border-color:#39988e }
+.care input:is([type=radio],[type=checkbox]) { accent-color:#176f6b; width:19px; height:19px; flex:none }
+.care li { display:flex; align-items:flex-start; gap:clamp(10px,3vw,22px); padding:22px 12px; border-top:1px solid #e1efec }
+.care .current { border-radius:18px; border:1px solid #a9ddd3 }
+.care .day { display:grid; place-items:center; width:44px; height:44px; border-radius:50%; font-weight:700; background:#ecf2f2; color:#456367 }
+.care .current .day { background:#176f6b; color:white }
+.care .checked .day { background:#cef1e6; color:#165c55 }

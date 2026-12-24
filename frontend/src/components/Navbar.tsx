@@ -66,11 +66,10 @@ export default function Navbar({ name, onLogout }: { name: string | null | undef
               className="flex items-center gap-2 rounded-full border border-brand-300/60 bg-[#eff9f7] py-1 pr-3 pl-1 font-semibold text-brand-700 transition hover:bg-[#daf1eb] focus-visible:outline-2 aria-[current=page]:border-brand-600">
               <span aria-hidden="true" className="grid size-8 place-items-center rounded-full bg-brand-700 text-white">{Array.from(name)[0]?.toLocaleUpperCase("fr")}</span>
               <span className="max-w-16 truncate lg:max-w-32">{name}</span>
-              <svg aria-hidden="true" className="hidden sm:block" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.7"><path d="m6 3 5 5-5 5"/></svg>
             </NavLink>
             <button type="button" title="Déconnexion" className="cursor-pointer rounded-full border border-neutral-300 p-2.5 hover:text-brand-700" onClick={logout}>
               <span className="sr-only lg:not-sr-only">Déconnexion</span>
-              <svg aria-hidden="true" className="lg:hidden" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M10 4H4v16h6m-1-8h12m-5-5 5 5-5 5"/></svg>
+              <svg aria-hidden="true" className="lg:hidden" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 2v10M6 5a9 9 0 1 0 12 0"/></svg>
             </button>
             {error && <span role="alert">Déconnexion impossible.</span>}
           </div>
